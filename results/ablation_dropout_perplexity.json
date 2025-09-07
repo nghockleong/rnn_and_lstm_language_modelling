@@ -1,0 +1,10 @@
+[
+    {
+        "dropout": 0.0,
+        "test_perplexity": 412.21326913159015
+    },
+    {
+        "dropout": 0.2,
+        "test_perplexity": 408.64234539857557
+    }
+]

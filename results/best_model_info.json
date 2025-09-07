@@ -1,0 +1,12 @@
+{
+    "rnn": {
+        "train_time": 139.50540828704834,
+        "batch_size": 64,
+        "learning_rate": 0.001
+    },
+    "lstm": {
+        "train_time": 155.3310809135437,
+        "batch_size": 64,
+        "learning_rate": 0.001
+    }
+}

@@ -1,0 +1,10 @@
+[
+    {
+        "context_length": 30,
+        "test_perplexity": 412.21326913159015
+    },
+    {
+        "context_length": 50,
+        "test_perplexity": 412.0416042310282
+    }
+]

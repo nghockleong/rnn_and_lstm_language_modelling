@@ -1,0 +1,10 @@
+{
+    "rnn": {
+        "val_perplexity": 566.2057258562484,
+        "test_perplexity": 550.5508184143619
+    },
+    "lstm": {
+        "val_perplexity": 425.27870400945636,
+        "test_perplexity": 412.21326913159015
+    }
+}
